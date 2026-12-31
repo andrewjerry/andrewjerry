@@ -6,6 +6,8 @@ Open-source libraries, CLIs, and reference architectures extracted from producti
 
 ### AI Agent & Runtime Security
 
+`agent-ward`, `agent-egress-proxy`, and `agent-sandbox-verify` compose as a 3-layer agent runtime stack: signed policy plane, UID-isolated egress/credential sidecar, and in-container verification harness.
+
 - [`agent-ward`](https://github.com/andrewjerry/agent-ward): Ed25519-signed capability policy engine, monotonic overrides, and runaway-loop guard for autonomous AI agents (`TypeScript` / `npm` `@ajerry/agent-ward`, sole dep `zod`) [![CI](https://github.com/andrewjerry/agent-ward/actions/workflows/ci.yml/badge.svg)](https://github.com/andrewjerry/agent-ward/actions/workflows/ci.yml)
 - [`agent-egress-proxy`](https://github.com/andrewjerry/agent-egress-proxy): UID-scoped `iptables` network isolation and late-bound credential-injecting egress proxy for agent containers (`TypeScript` / `Docker`, sole dep `zod`) [![CI](https://github.com/andrewjerry/agent-egress-proxy/actions/workflows/ci.yml/badge.svg)](https://github.com/andrewjerry/agent-egress-proxy/actions/workflows/ci.yml)
 - [`agent-sandbox-verify`](https://github.com/andrewjerry/agent-sandbox-verify): Empirical runtime security verification harness for containerized AI agent sandboxes (`TypeScript` / `Docker`, zero deps) [![CI](https://github.com/andrewjerry/agent-sandbox-verify/actions/workflows/ci.yml/badge.svg)](https://github.com/andrewjerry/agent-sandbox-verify/actions/workflows/ci.yml)
