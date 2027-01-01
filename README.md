@@ -4,6 +4,17 @@ Security Engineer focused on AI agent runtime security, edge cryptography, multi
 
 Open-source libraries, CLIs, and reference architectures extracted from production work. Everything here is Apache-2.0 licensed and currently pre-1.0 (`0.x`).
 
+### Live Browser Tools
+
+Zero-backend client-side demos hosted on GitHub Pages:
+
+| Tool | Live Demo | What it runs client-side |
+| --- | --- | --- |
+| `ioc-scan` | [andrewjerry.github.io/ioc-scan](https://andrewjerry.github.io/ioc-scan/) | Extracts and defangs IOCs from raw text or DOM snapshots with RFC/IANA validation |
+| `dfir-parsekit` | [andrewjerry.github.io/dfir-parsekit](https://andrewjerry.github.io/dfir-parsekit/) | Decodes DFIR timestamps, conservative Base64 blobs, and offensive User-Agent strings |
+| `domain-posture-audit` | [andrewjerry.github.io/domain-posture-audit](https://andrewjerry.github.io/domain-posture-audit/) | Queries DNS-over-HTTPS directly for SPF/DMARC/DKIM checks and DNS cutover diffs |
+| `safe-genui-spec` | [andrewjerry.github.io/safe-genui-spec](https://andrewjerry.github.io/safe-genui-spec/) | Validates and renders LLM-generated UI specs inside a 500ms Web Worker sandbox |
+
 ### AI Agent & Runtime Security
 
 `agent-ward`, `agent-egress-proxy`, and `agent-sandbox-verify` compose as a 3-layer agent runtime stack: signed policy plane, UID-isolated egress/credential sidecar, and in-container verification harness.
